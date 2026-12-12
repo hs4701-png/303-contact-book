@@ -25,50 +25,50 @@
    - WEEK_DATA  ：五天的內容，一定要剛好五天，放假那天也要留著
    - 換行請用 \n；引號請一律用單引號 '
    ============================================================ */
-const WEEK_NUMBER = 15;
+const WEEK_NUMBER = 16;
 const WEEK_DATA = [
   {
-    label: '一', date: '12/7',
-    homework: '',
+    label: '一', date: '12/14',
+    homework: 'L11甲本造詞×9\n數習90.91',
     exam: '',
-    bring: '美勞用具：彩色筆、鉛筆盒、保麗龍膠和剪刀',
-    reminder: '',
-    announce: '校慶補假'
-  },
-  {
-    label: '二', date: '12/8',
-    homework: 'L10圈詞×2\n數練44.45',
-    exam: '成語(　　)',
     bring: '',
     reminder: '',
     announce: ''
   },
   {
-    label: '三', date: '12/9',
-    homework: 'L10語句\n考聽寫L10\n數習85〜87',
-    exam: '',
+    label: '二', date: '12/15',
+    homework: 'L11甲本完\n數習92.93',
+    exam: '字音字形(　　)',
+    bring: '',
+    reminder: '',
+    announce: ''
+  },
+  {
+    label: '三', date: '12/16',
+    homework: 'L11圈詞×2\n數練49\n數習94.95',
+    exam: '成語(　　)',
     bring: '直笛',
     reminder: '',
     announce: ''
   },
   {
-    label: '四', date: '12/10',
-    homework: 'L10國習\n罰簽聽寫L10\n數習88.89',
-    exam: '修辭(　　)',
-    bring: '',
-    reminder: '',
-    announce: ''
-  },
-  {
-    label: '五', date: '12/11',
-    homework: 'L10國練\n預習L11\n閱讀單\n數練46〜48',
+    label: '四', date: '12/17',
+    homework: 'L11語句\n考聽寫L11\n數習96.97',
     exam: '',
     bring: '',
     reminder: '',
     announce: ''
   },
+  {
+    label: '五', date: '12/18',
+    homework: 'L11國習\n罰簽聽寫L11\n閱讀單\n數練50.51',
+    exam: '修辭(　　)',
+    bring: '',
+    reminder: '',
+    announce: ''
+  },
 ];
-const LAST_UPDATED = '2026/12/05 已更新';
+const LAST_UPDATED = '2026/12/12 已更新';
 
 // 值日生輪值：6組，每組顧一整週，第N週對應第N組（超過6週則循環）
 const DUTY_GROUPS = [
@@ -99,7 +99,7 @@ window.CB_ZHUYIN_FIX = {
 window.CB_DATA = {
   week: WEEK_NUMBER,
   days: WEEK_DATA,
-  duty: DUTY_GROUPS[1], // 第15週：5-8號續值一週（暫時指定，之後恢復自動輪替）
+  duty: DUTY_GROUPS[2], // 第16週：9-12號值日（暫時指定，之後恢復自動輪替）
   updated: LAST_UPDATED
 };
 </script>
